@@ -59,4 +59,4 @@ Teams putting agents into real products, especially where an agent's actions hav
 
 AgentFence is a product of [Savilinks Technology](https://savilinks.com), designed and built by [Emmanuel Pius](https://github.com/Skillodev).
 
-Questions or early-access interest: emmanuel@savilinks.com](mailto:emmanuelpius@savilinks.com)
+Questions or early-access interest: emmanuel@savilinks.com
